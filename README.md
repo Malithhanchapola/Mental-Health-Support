@@ -1,44 +1,127 @@
-### ThinkWell AI: Mental Health Support Application
+ThinkWell AI – Mental Health Support Application
 
-ThinkWell AI is an advanced mental health support application designed to offer therapeutic assistance through Cognitive Behavioral Therapy (CBT) techniques. The application leverages a FastAPI backend integrated with various machine learning models and services to provide real-time, personalized mental health support. Users can interact with the Thinkwell AI chatbot via a friendly web interface powered by Streamlit, which allows for an engaging conversational experience.
+Overview
 
-#### Features:
-- **Personalized Therapy Sessions:** Each user receives therapy sessions tailored to their needs, facilitated by an AI therapist named "Thinkwell."
-- **Real-time Interaction:** Utilizing the Cohere Chatbot and RagChain models, the application can process and respond to user inputs dynamically, simulating a natural conversation flow.
-- **Session Management:** Users can start, continue, and end sessions, with all interactions securely logged for continuity of care.
-- **User Authentication:** Secure Google OAuth for user authentication ensures that only authorized users can access their sessions.
-- **Responsive Design:** The application is designed to be responsive and accessible from various devices, ensuring a seamless user experience.
+ThinkWell AI is an intelligent mental health support application designed to provide personalized therapeutic assistance using Cognitive Behavioral Therapy (CBT) techniques. The platform enables users to interact with an AI-powered therapist through a conversational interface, offering real-time support in a secure and user-friendly environment.
 
-#### Technologies Used:
-- **FastAPI:** Used for building the robust API that handles all backend logic, including user data processing and session management.
-- **Streamlit:** Provides the frontend interface for user interaction with the AI chatbot.
-- **MongoDB Atlas:** Utilized for secure storage of user sessions and transcripts, ensuring data persistence and security.
-- **Cohere Chatbot:** Powers the AI-driven responses, offering a conversational model that handles user queries in real-time.
-- **RagChain:** Integrates multiple data sources for comprehensive context management during user interactions.
-- **Modal:** Used to serverlesly host the FastAPI server. 
+The application combines a FastAPI backend, machine learning models, and a Streamlit-based frontend to deliver engaging, session-based mental health interactions while maintaining strong privacy and data security standards.
 
-#### How to Run the Application:
-1. **Setup Environment:**
-   - Ensure Python 3.8 or newer is installed.
-   - Install required packages from the provided `requirements.txt` file using the command:
-     pip install -r requirements.txt
-2. **API Keys and Authentication:**
-   - Set up Google OAuth credentials and MongoDB Atlas for database management.
-   - Ensure all secret keys and API endpoints are configured correctly in the application settings.
+Features
 
-3. **Starting the Server:**
-   - Run the FastAPI server with the command:
-     ```bash
-     modal serve modal_back.py
-     ```
-   - Open another terminal and start the Streamlit frontend:
-     ```bash
-     streamlit run streamlit_app.py
-     ````
+AI-Powered Therapy Sessions: Personalized CBT-based conversations with an AI therapist named ThinkWell.
 
-4. **Using the Application:**
-   - Navigate to the specified localhost address in a web browser to interact with the ThinkWell AI chatbot.
-   - Log in using a Google account to start a session.
+Real-Time Chat Interaction: Dynamic and natural conversations powered by advanced language models.
 
-#### Security and Privacy:
-- All user data is handled with strict confidentiality. Authentication is managed through secure protocols, and user transcripts are stored securely in MongoDB Atlas with restricted access.
+Session Management: Users can start, continue, and end therapy sessions with conversation history preserved.
+
+Secure User Authentication: Google OAuth integration for safe and authorized access.
+
+Conversation Logging: Secure storage of session transcripts for continuity of care.
+
+Responsive Interface: Accessible and optimized for different screen sizes and devices.
+
+Technologies Used
+
+Backend: FastAPI
+
+Frontend: Streamlit
+
+Database: MongoDB Atlas
+
+AI & ML Services: Cohere Chatbot, RagChain
+
+Authentication: Google OAuth
+
+Serverless Hosting: Modal
+
+Programming Language: Python
+
+System Requirements
+
+Python 3.8 or higher
+
+Active internet connection
+
+Google OAuth credentials
+
+MongoDB Atlas account
+
+Installation & Setup
+1. Clone the repository
+git clone https://github.com/yourusername/ThinkWell-AI.git
+cd ThinkWell-AI
+
+2. Install dependencies
+pip install -r requirements.txt
+
+3. Configure Environment Variables
+
+Set up Google OAuth credentials
+
+Configure MongoDB Atlas connection
+
+Add required API keys and secrets in the application configuration
+
+4. Run the Backend Server
+modal serve modal_back.py
+
+5. Run the Frontend Application
+streamlit run streamlit_app.py
+
+6. Access the Application
+
+Open your browser and navigate to the provided localhost URL to start interacting with ThinkWell AI.
+
+Usage
+
+Log in using a Google account.
+
+Start a therapy session with the AI chatbot.
+
+Engage in real-time CBT-based conversations.
+
+End sessions securely with data stored for future continuity.
+
+Security & Privacy
+
+All user interactions are handled with strict confidentiality.
+
+Authentication is secured using Google OAuth.
+
+Session data and transcripts are stored securely in MongoDB Atlas with controlled access.
+
+Contributing
+
+Contributions are welcome to improve this project.
+
+Fork the repository
+
+Create a feature branch:
+
+git checkout -b feature-branch
+
+
+Commit your changes:
+
+git commit -m "Add new feature"
+
+
+Push to GitHub:
+
+git push origin feature-branch
+
+
+Open a pull request
+
+License
+
+This project is licensed under the MIT License.
+See the LICENSE file for more details.
+
+Contact
+
+For questions, suggestions, or collaboration:
+
+Email: malithhanchapola.dev@gmail.com
+
+GitHub: https://github.com/yourusername
