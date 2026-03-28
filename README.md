@@ -1,127 +1,119 @@
-ThinkWell AI – Mental Health Support Application
+# ThinkWell AI – Mental Health Support Application
 
-Overview
+## Overview
 
-ThinkWell AI is an intelligent mental health support application designed to provide personalized therapeutic assistance using Cognitive Behavioral Therapy (CBT) techniques. The platform enables users to interact with an AI-powered therapist through a conversational interface, offering real-time support in a secure and user-friendly environment.
+The **ThinkWell AI** is an intelligent mental health support application designed to provide **personalized therapeutic assistance** using **Cognitive Behavioral Therapy (CBT)** techniques. The platform allows users to interact with an AI-powered therapist through a conversational interface, offering real-time support in a secure and user-friendly environment.
 
-The application combines a FastAPI backend, machine learning models, and a Streamlit-based frontend to deliver engaging, session-based mental health interactions while maintaining strong privacy and data security standards.
+The system integrates a **FastAPI backend**, advanced **machine learning models**, and a **Streamlit-based frontend** to deliver engaging, session-based mental health interactions while ensuring strong privacy and data security.
 
-Features
+## Features
 
-AI-Powered Therapy Sessions: Personalized CBT-based conversations with an AI therapist named ThinkWell.
+* **AI-Powered Therapy Sessions:** Personalized CBT-based conversations with an AI therapist named *ThinkWell*
+* **Real-Time Chat Interaction:** Dynamic and natural conversations powered by advanced language models
+* **Session Management:** Start, continue, and end therapy sessions with saved conversation history
+* **Secure Authentication:** Google OAuth integration for safe and authorized access
+* **Conversation Logging:** Secure storage of session transcripts for continuity
+* **Responsive Interface:** Optimized for multiple devices and screen sizes
 
-Real-Time Chat Interaction: Dynamic and natural conversations powered by advanced language models.
+## Technologies Used
 
-Session Management: Users can start, continue, and end therapy sessions with conversation history preserved.
+* **Backend:** FastAPI
+* **Frontend:** Streamlit
+* **Database:** MongoDB Atlas
+* **AI & ML Services:** Cohere Chatbot, RagChain
+* **Authentication:** Google OAuth
+* **Serverless Hosting:** Modal
+* **Programming Language:** Python
 
-Secure User Authentication: Google OAuth integration for safe and authorized access.
+## System Requirements
 
-Conversation Logging: Secure storage of session transcripts for continuity of care.
+* Python 3.8 or higher
+* Active internet connection
+* Google OAuth credentials
+* MongoDB Atlas account
 
-Responsive Interface: Accessible and optimized for different screen sizes and devices.
+## Installation & Setup
 
-Technologies Used
+### 1. Clone the repository
 
-Backend: FastAPI
-
-Frontend: Streamlit
-
-Database: MongoDB Atlas
-
-AI & ML Services: Cohere Chatbot, RagChain
-
-Authentication: Google OAuth
-
-Serverless Hosting: Modal
-
-Programming Language: Python
-
-System Requirements
-
-Python 3.8 or higher
-
-Active internet connection
-
-Google OAuth credentials
-
-MongoDB Atlas account
-
-Installation & Setup
-1. Clone the repository
+```bash
 git clone https://github.com/yourusername/ThinkWell-AI.git
 cd ThinkWell-AI
+```
 
-2. Install dependencies
+### 2. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-3. Configure Environment Variables
+### 3. Configure environment variables
 
-Set up Google OAuth credentials
+* Set up **Google OAuth credentials**
+* Configure **MongoDB Atlas connection**
+* Add required API keys and secrets
 
-Configure MongoDB Atlas connection
+### 4. Run the backend server
 
-Add required API keys and secrets in the application configuration
-
-4. Run the Backend Server
+```bash
 modal serve modal_back.py
+```
 
-5. Run the Frontend Application
+### 5. Run the frontend application
+
+```bash
 streamlit run streamlit_app.py
+```
 
-6. Access the Application
+### 6. Access the application
 
-Open your browser and navigate to the provided localhost URL to start interacting with ThinkWell AI.
+Open your browser and navigate to the provided localhost URL to interact with ThinkWell AI.
 
-Usage
+## Usage
 
-Log in using a Google account.
+* Log in using a Google account
+* Start a therapy session with the AI chatbot
+* Engage in real-time CBT-based conversations
+* End sessions securely with saved history
 
-Start a therapy session with the AI chatbot.
+## Security & Privacy
 
-Engage in real-time CBT-based conversations.
+* All user interactions are handled with strict confidentiality
+* Authentication is secured using Google OAuth
+* Session data is stored securely in MongoDB Atlas
+* No unauthorized access to user data
 
-End sessions securely with data stored for future continuity.
+## Contributing
 
-Security & Privacy
+Contributions are welcome!
 
-All user interactions are handled with strict confidentiality.
+1. Fork the repository
+2. Create a feature branch:
 
-Authentication is secured using Google OAuth.
+   ```bash
+   git checkout -b feature-branch
+   ```
+3. Commit your changes:
 
-Session data and transcripts are stored securely in MongoDB Atlas with controlled access.
+   ```bash
+   git commit -m "Add new feature"
+   ```
+4. Push to GitHub:
 
-Contributing
+   ```bash
+   git push origin feature-branch
+   ```
+5. Open a pull request
 
-Contributions are welcome to improve this project.
+## License
 
-Fork the repository
+This project is licensed under the **MIT License**.
+See the LICENSE file for details.
 
-Create a feature branch:
-
-git checkout -b feature-branch
-
-
-Commit your changes:
-
-git commit -m "Add new feature"
-
-
-Push to GitHub:
-
-git push origin feature-branch
-
-
-Open a pull request
-
-License
-
-This project is licensed under the MIT License.
-See the LICENSE file for more details.
-
-Contact
+## Contact
 
 For questions, suggestions, or collaboration:
 
-Email: malithhanchapola.dev@gmail.com
+* **Email:** [malithhanchapola.dev@gmail.com](mailto:malithhanchapola.dev@gmail.com)
+* **GitHub:** [https://github.com/yourusername](https://github.com/yourusername)
 
-GitHub: https://github.com/yourusername
